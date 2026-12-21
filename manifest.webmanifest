@@ -1,0 +1,21 @@
+{
+  "name": "Alp'in Formula 1 Sayı Yarışı",
+  "short_name": "Alp F1 Sayı",
+  "description": "5 yaşındaki Alp için F1 yarış arabalarıyla sayı öğrenme oyunu. Türkçe, çevrimdışı, reklamsız.",
+  "lang": "tr",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0e1626",
+  "theme_color": "#101828",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
